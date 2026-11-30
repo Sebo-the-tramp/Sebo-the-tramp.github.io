@@ -14,7 +14,7 @@ sys.path.insert(0, str(SOURCE))
 
 from dataset_catalog import (
     cached_sizes, catalog, dataset_details, dataset_overrides, dataset_research_records,
-    hub_names, saved_datasets, size_label,
+    hub_names, saved_dataset_pages, saved_datasets, size_label,
 )
 from dataset_extract import ROLE_LABELS, aliases, dataset_key, dataset_name
 from survey import paper_records
@@ -54,11 +54,12 @@ def main():
         conn.row_factory = sqlite3.Row
         papers = list(paper_records(conn, os.environ.get("FF3D_LLM_MODEL", "qwen3.8-27b")))
         repo_ids = saved_datasets(conn)
+        project_pages = saved_dataset_pages(conn)
         findings = dataset_research_records(conn)
         overrides = dataset_overrides(conn)
     data_path = SITE / "data/survey.json"
     previous = json.loads(data_path.read_text(encoding="utf-8")) if data_path.is_file() else {}
-    metadata = catalog()
+    metadata = catalog(project_pages)
     measurements = cached_sizes(SOURCE / "data/dataset-sizes.json")
     known_repos = hub_names()
     alternate_names = defaultdict(set)
@@ -106,6 +107,10 @@ def main():
         group = groups.setdefault(dataset_key(name), {"name": name, "papers": {}, "names": set()})
         group["names"].add(repo)
         group["repo"] = repo
+    for key, registration in project_pages.items():
+        name = registration["name"]
+        group = groups.setdefault(key, {"name": name, "papers": {}, "names": set()})
+        group["names"].add(name)
 
     dataset_data = {}
     for key, group in sorted(groups.items()):

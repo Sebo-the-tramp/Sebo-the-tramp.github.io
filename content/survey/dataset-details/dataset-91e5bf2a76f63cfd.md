@@ -1,5 +1,5 @@
 {
-  "title": "Toys4k",
+  "title": "Toys4K",
   "type": "survey",
   "comments": false,
   "survey_view": "dataset",
