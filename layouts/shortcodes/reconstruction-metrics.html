@@ -1,0 +1,15 @@
+<div id="reconstruction-metrics">
+    <p>
+        <label for="reconstruction-threshold">Distance threshold (toy units)</label>
+        <input id="reconstruction-threshold" type="range" min="1" max="60" value="14" aria-describedby="reconstruction-threshold-value">
+        <output id="reconstruction-threshold-value" for="reconstruction-threshold" aria-hidden="true">14</output>
+    </p>
+    <p><label><input id="reconstruction-crop" type="checkbox"> Remove the right side of the prediction</label></p>
+    <canvas width="480" height="166" role="img" aria-label="Reference points are circles and predicted points are crosses. Marks fade when their nearest point in the other set is outside the threshold." style="display: block; width: 100%; max-width: 480px; height: auto; margin: auto;"></canvas>
+    <p>Reference ○ · Prediction + · Faded marks fall outside the threshold</p>
+    <p><output id="reconstruction-scores" for="reconstruction-threshold reconstruction-crop" aria-live="polite"></output></p>
+    <noscript>Enable JavaScript to explore how the scores change.</noscript>
+</div>
+{{ with resources.Get "js/notebook/reconstruction-metrics.js" | minify }}
+    <script src="{{ .RelPermalink }}" defer></script>
+{{ end }}
