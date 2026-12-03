@@ -4,7 +4,7 @@ description: The earth is waming up and everyone seems not to be allarmed, but t
 slug: the-frog-in-the-pot
 date: 2023-01-15T14:36:13+02:00
 image: cover.jpg
-draft: false
+draft: true
 categories:
     - Thoughts
 tags:

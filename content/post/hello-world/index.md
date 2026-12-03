@@ -4,7 +4,7 @@ description: Welcome to my first blog post
 slug: hello-world
 date: 2022-10-20T20:21:13+02:00
 image: cover.jpg
-draft: false
+draft: true
 categories:
     - Journal
 tags:
