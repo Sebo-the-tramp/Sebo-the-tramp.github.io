@@ -2,7 +2,7 @@
 title: An interactive overview of Feed-Forward 3D metrics
 description: Explore how precision, recall, and F-score respond to missing geometry and distance thresholds.
 date: 2026-12-02
-draft: false
+draft: true
 comments: false
 ---
 
