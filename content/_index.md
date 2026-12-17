@@ -102,16 +102,16 @@ I am deeply invested in creating content around fitness and exploring the potent
 
 ## News
 
-- **2026** 🎉: **NewtPhys**, a physics-grounded benchmark for evaluating foundation models on Newtonian reasoning, accepted at [ICLR 2027](https://iclr.cc/).
+- **2026**: 🎉 **NewtPhys**, a physics-grounded benchmark for evaluating foundation models on Newtonian reasoning, accepted at [ICLR 2027](https://iclr.cc/).
 - **2026**: Started a PhD in 3D computer vision at [Lund University](https://www.lunduniversity.lu.se/) with [Viktor Larsson](https://vlarsson.github.io/) and [Anders Heyden](https://portal.research.lu.se/sv/persons/anders-heyden/).
 - **2026**: Accepted into the [Wallenberg AI, Autonomous Systems and Software Program (WASP)](https://wasp-sweden.org/).
 - **2026**: Joined [CavadaLabs Srl](https://cavadalabs.com/) as Advisor.
-- **2026** 🎉: **Training-Free Fine-Grained Semantic Segmentations in Low Data Regimes: A FungiTastic Baseline** accepted at the 13th Workshop on Fine-Grained Visual Categorization, CVPR 2026. [Paper](https://arxiv.org/abs/2605.22492)
+- **2026**: 🎉 **Training-Free Fine-Grained Semantic Segmentations in Low Data Regimes: A FungiTastic Baseline** accepted at the 13th Workshop on Fine-Grained Visual Categorization, CVPR 2026. [Paper](https://arxiv.org/abs/2605.22492)
 - **2026**: Started as a Research Intern at CovisionLab, working on diffusion-driven synthesis and robustness evaluation for perception models.
 - **2025**: Collaborated with Inria Paris on **NewtPhys**, a physics-grounded benchmark for evaluating foundation models on Newtonian reasoning.
-- **2025** 🎉: **CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers** accepted at [ICCV 2025](https://iccv.thecvf.com/). [Paper](https://arxiv.org/abs/2412.13810)
+- **2025**: 🎉 **CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers** accepted at [ICCV 2025](https://iccv.thecvf.com/). [Paper](https://arxiv.org/abs/2412.13810)
 - **2025**: Graduated from MBZUAI with a Master of Research in Computer Vision.
-- **2025** 🎉: **All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages** accepted at [CVPR 2025](https://cvpr.thecvf.com/). [Paper](https://arxiv.org/abs/2411.16508)
+- **2025**: 🎉 **All Languages Matter: Evaluating LMMs on Culturally Diverse 100 Languages** accepted at [CVPR 2025](https://cvpr.thecvf.com/). [Paper](https://arxiv.org/abs/2411.16508)
 - **2024**: **Does Complexity Pay Off?** received Best Paper Award at [HEALTHINFO 2024](https://www.iaria.org/conferences2024/HEALTHINFO24.html). [Paper](https://www.thinkmind.org/articles/healthinfo_2024_2_60_90043.pdf)
 - **2023**: Graduated from the Free University of Bozen-Bolzano with a B.Sc. in Computer Science.
 
