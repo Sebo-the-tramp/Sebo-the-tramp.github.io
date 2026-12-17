@@ -102,6 +102,7 @@ I am deeply invested in creating content around fitness and exploring the potent
 
 ## News
 
+- **2026**: **NewtPhys**, a physics-grounded benchmark for evaluating foundation models on Newtonian reasoning, accepted at [ICLR 2027](https://iclr.cc/).
 - **2026**: Started a PhD in 3D computer vision at [Lund University](https://www.lunduniversity.lu.se/) with [Viktor Larsson](https://vlarsson.github.io/) and [Anders Heyden](https://portal.research.lu.se/sv/persons/anders-heyden/).
 - **2026**: Accepted into the [Wallenberg AI, Autonomous Systems and Software Program (WASP)](https://wasp-sweden.org/).
 - **2026**: Joined [CavadaLabs Srl](https://cavadalabs.com/) as Advisor.
