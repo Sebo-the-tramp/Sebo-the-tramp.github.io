@@ -5,7 +5,6 @@ slug: newtphys
 date: 2026-04-20T10:00:00+02:00
 draft: false
 image: newtphys.png
-
 tags:
     - Publications
 
@@ -13,7 +12,7 @@ comments: false
 
 ---
 
-### Preprint in preparation
+### Accepted at ICLR 2027
 
 **NewtPhys: Do Foundation Models Understand Newtonian Physics?**
 
