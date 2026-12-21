@@ -1,6 +1,6 @@
 ---
 title: "DeCo: Training-Free Basis Maps for Depth Correction"
-description: "arXiv preprint"
+description: "A training free approach on correcting single-multi view depth models "
 slug: deco
 date: 2026-12-15
 draft: false
